@@ -1,0 +1,34 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- 环境变量 / 密钥 ----
+.env
+.env.*
+
+# ---- 数据库（运行时生成，不进仓库）----
+*.db
+*.sqlite
+*.sqlite3
+
+# ---- 前端 / Node ----
+node_modules/
+dist/
+build/
+*.local
+
+# ---- IDE / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---- 日志 ----
+*.log
